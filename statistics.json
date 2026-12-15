@@ -1,7 +1,7 @@
 {
     "nonebot-plugin-status": {
-        "down7": 3739,
-        "down30": 6425,
+        "down7": 465,
+        "down30": 6412,
         "lastup": 1725355260
     },
     "haruka-bot": {
@@ -15,28 +15,28 @@
         "lastup": 1689643556
     },
     "nonebot-plugin-docs": {
-        "down7": 48,
-        "down30": 153,
+        "down7": 46,
+        "down30": 139,
         "lastup": 1775014463
     },
     "nonebot-plugin-sentry": {
-        "down7": 3772,
-        "down30": 6448,
+        "down7": 479,
+        "down30": 6427,
         "lastup": 1714988181
     },
     "nonebot-plugin-apscheduler": {
-        "down7": 6282,
-        "down30": 17624,
+        "down7": 2616,
+        "down30": 17236,
         "lastup": 1719580630
     },
     "nonebot-plugin-picsearcher": {
         "down7": 0,
-        "down30": 5,
+        "down30": 4,
         "lastup": 1667632895
     },
     "nonebot-plugin-navicat": {
-        "down7": 14,
-        "down30": 26,
+        "down7": 6,
+        "down30": 25,
         "lastup": 1726906161
     },
     "nonebot-plugin-translator": {
@@ -46,11 +46,11 @@
     },
     "nonebot-plugin-mqtt": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1694016377
     },
     "nonebot-plugin-songpicker2": {
-        "down7": 1,
+        "down7": 0,
         "down30": 4,
         "lastup": 1687857850
     },
@@ -60,12 +60,12 @@
         "lastup": 1665421474
     },
     "nonebot-bison": {
-        "down7": 37,
-        "down30": 176,
+        "down7": 29,
+        "down30": 157,
         "lastup": 1768123341
     },
     "nonebot-plugin-ncm": {
-        "down7": 1,
+        "down7": 0,
         "down30": 1,
         "lastup": 1736994978
     },
@@ -76,12 +76,12 @@
     },
     "nonebot-plugin-guess": {
         "down7": 5,
-        "down30": 28,
+        "down30": 31,
         "lastup": 1665888813
     },
     "nonebot-plugin-abbrreply": {
         "down7": 0,
-        "down30": 4,
+        "down30": 3,
         "lastup": 1666322295
     },
     "nonebot-plugin-biliav": {
@@ -90,18 +90,18 @@
         "lastup": 1727408125
     },
     "nonebot-plugin-analysis-bilibili": {
-        "down7": 2,
-        "down30": 42,
+        "down7": 1,
+        "down30": 40,
         "lastup": 1793172515
     },
     "nonebot-plugin-localstore": {
-        "down7": 8227,
-        "down30": 22415,
+        "down7": 4114,
+        "down30": 22023,
         "lastup": 1740833644
     },
     "nonebot-plugin-alconna": {
-        "down7": 6312,
-        "down30": 17222,
+        "down7": 2680,
+        "down30": 16916,
         "lastup": 1783651269
     },
     "nonebot-plugin-mcstatus": {
@@ -111,17 +111,17 @@
     },
     "nonebot-plugin-help": {
         "down7": 3,
-        "down30": 6,
+        "down30": 5,
         "lastup": 1691756519
     },
     "nonebot-plugin-alias": {
-        "down7": 1,
-        "down30": 7,
+        "down7": 4,
+        "down30": 10,
         "lastup": 1725627584
     },
     "nonebot-plugin-withdraw": {
         "down7": 10,
-        "down30": 54,
+        "down30": 53,
         "lastup": 1733235573
     },
     "nonebot-plugin-pixivrank-search": {
@@ -145,8 +145,8 @@
         "lastup": 1777793781
     },
     "nonebot-plugin-autohelp": {
-        "down7": 19,
-        "down30": 146,
+        "down7": 11,
+        "down30": 156,
         "lastup": 1665852237
     },
     "nonebot-plugin-flexperm": {
@@ -165,18 +165,18 @@
         "lastup": 1726466622
     },
     "nb2chan": {
-        "down7": 10,
+        "down7": 8,
         "down30": 10,
         "lastup": 1645345298
     },
     "nonebot-plugin-setu-now": {
-        "down7": 1,
-        "down30": 8,
+        "down7": 0,
+        "down30": 4,
         "lastup": 1733281770
     },
     "nonebot-plugin-leetcode": {
         "down7": 0,
-        "down30": 2,
+        "down30": 1,
         "lastup": 1648835380
     },
     "nonebot-plugin-youthstudy": {
@@ -215,32 +215,32 @@
         "lastup": 1723389100
     },
     "nonebot-plugin-htmlrender": {
-        "down7": 1208,
-        "down30": 5556,
+        "down7": 1051,
+        "down30": 5439,
         "lastup": 1785387809
     },
     "nonebot-plugin-admin": {
         "down7": 2,
-        "down30": 13,
+        "down30": 14,
         "lastup": 1784900680
     },
     "nonebot-plugin-memes": {
-        "down7": 56,
-        "down30": 372,
+        "down7": 48,
+        "down30": 331,
         "lastup": 1744714451
     },
     "nonebot-plugin-repeater": {
         "down7": 4,
-        "down30": 23,
+        "down30": 27,
         "lastup": 1659354567
     },
     "nonebot-plugin-directlinker": {
-        "down7": 13,
+        "down7": 8,
         "down30": 18,
         "lastup": 1676211671
     },
     "nonebot-plugin-forwarder": {
-        "down7": 17,
+        "down7": 12,
         "down30": 22,
         "lastup": 1671777010
     },
@@ -251,17 +251,17 @@
     },
     "nonebot-plugin-crazy-thursday": {
         "down7": 5,
-        "down30": 27,
+        "down30": 30,
         "lastup": 1696643562
     },
     "nonebot-plugin-covid19-news": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1671254145
     },
     "nonebot-plugin-remake": {
-        "down7": 2,
-        "down30": 10,
+        "down7": 1,
+        "down30": 8,
         "lastup": 1731682708
     },
     "nonebot-plugin-weather-lite": {
@@ -270,43 +270,43 @@
         "lastup": 1642649677
     },
     "nonebot-plugin-fortune": {
-        "down7": 3,
-        "down30": 19,
+        "down7": 2,
+        "down30": 18,
         "lastup": 1689432181
     },
     "nonebot-plugin-tarot": {
         "down7": 1,
-        "down30": 4,
+        "down30": 2,
         "lastup": 1680008184
     },
     "nonebot-plugin-emojimix": {
-        "down7": 9,
-        "down30": 26,
+        "down7": 8,
+        "down30": 25,
         "lastup": 1733232351
     },
     "nonebot-plugin-what2eat": {
         "down7": 2,
-        "down30": 18,
+        "down30": 19,
         "lastup": 1680436527
     },
     "nonebot-plugin-datastore": {
-        "down7": 387,
-        "down30": 1798,
+        "down7": 306,
+        "down30": 1714,
         "lastup": 1755097399
     },
     "nonebot-plugin-boardgame": {
         "down7": 7,
-        "down30": 28,
+        "down30": 19,
         "lastup": 1733220748
     },
     "nonebot-plugin-wordcloud": {
-        "down7": 32,
-        "down30": 208,
+        "down7": 28,
+        "down30": 169,
         "lastup": 1783068450
     },
     "nonebot-plugin-chatrecorder": {
-        "down7": 90,
-        "down30": 409,
+        "down7": 74,
+        "down30": 353,
         "lastup": 1734606047
     },
     "nonebot-plugin-antiflash": {
@@ -320,22 +320,22 @@
         "lastup": 1736409317
     },
     "nonebot-plugin-txt2img": {
-        "down7": 9,
-        "down30": 31,
+        "down7": 3,
+        "down30": 32,
         "lastup": 1708579545
     },
     "nonebot-plugin-morning": {
         "down7": 2,
-        "down30": 10,
+        "down30": 12,
         "lastup": 1672198565
     },
     "nonebot-plugin-pixiv": {
         "down7": 0,
-        "down30": 2,
+        "down30": 1,
         "lastup": 1671529988
     },
     "yetanotherpicsearch": {
-        "down7": 1,
+        "down7": 0,
         "down30": 3,
         "lastup": 1758083709
     },
@@ -345,18 +345,18 @@
         "lastup": 1688976508
     },
     "nonebot-plugin-everyday-en": {
-        "down7": 19,
+        "down7": 17,
         "down30": 26,
         "lastup": 1648885503
     },
     "nonebot-plugin-fire": {
         "down7": 0,
-        "down30": 2,
+        "down30": 1,
         "lastup": 1648812818
     },
     "nonebot-plugin-qrcode": {
         "down7": 0,
-        "down30": 5,
+        "down30": 3,
         "lastup": 1737600139
     },
     "nonebot-plugin-ygo": {
@@ -366,7 +366,7 @@
     },
     "nonebot-plugin-bilibilibot": {
         "down7": 1,
-        "down30": 5,
+        "down30": 3,
         "lastup": 1704305572
     },
     "nonebot-plugin-color": {
@@ -400,8 +400,8 @@
         "lastup": 1769961832
     },
     "nonebot-plugin-wordle": {
-        "down7": 10,
-        "down30": 34,
+        "down7": 11,
+        "down30": 40,
         "lastup": 1734937363
     },
     "nonebot-plugin-giyf": {
@@ -415,13 +415,13 @@
         "lastup": 1671959158
     },
     "nonebot-plugin-params": {
-        "down7": 10,
-        "down30": 16,
+        "down7": 8,
+        "down30": 20,
         "lastup": 1648443367
     },
     "nonebot-plugin-handle": {
-        "down7": 3,
-        "down30": 15,
+        "down7": 4,
+        "down30": 14,
         "lastup": 1734937437
     },
     "nonebot-plugin-minesweeper": {
@@ -431,7 +431,7 @@
     },
     "nonebot-plugin-draw": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1649730904
     },
     "nonebot-plugin-randomtkk": {
@@ -470,8 +470,8 @@
         "lastup": 1733291298
     },
     "nonebot-plugin-chess": {
-        "down7": 2,
-        "down30": 6,
+        "down7": 3,
+        "down30": 8,
         "lastup": 1733231732
     },
     "nonebot-plugin-charpic": {
@@ -510,8 +510,8 @@
         "lastup": 1680573766
     },
     "nonebot-plugin-tortoise-orm": {
-        "down7": 18,
-        "down30": 120,
+        "down7": 9,
+        "down30": 104,
         "lastup": 1720507296
     },
     "nonebot-plugin-dailysign": {
@@ -530,8 +530,8 @@
         "lastup": 1685481713
     },
     "nonebot-plugin-imagetools": {
-        "down7": 9,
-        "down30": 31,
+        "down7": 8,
+        "down30": 30,
         "lastup": 1732190380
     },
     "nonebot-plugin-warframe-clock": {
@@ -550,13 +550,13 @@
         "lastup": 1759228857
     },
     "nonebot-plugin-covid-19-by": {
-        "down7": 10,
+        "down7": 8,
         "down30": 10,
         "lastup": 1659617513
     },
     "nonebot-plugin-reboot": {
         "down7": 1,
-        "down30": 21,
+        "down30": 19,
         "lastup": 1687602870
     },
     "nonebot-plugin-setu4": {
@@ -570,7 +570,7 @@
         "lastup": 1709116786
     },
     "nonebot-plugin-today-in-history": {
-        "down7": 12,
+        "down7": 11,
         "down30": 13,
         "lastup": 1787843754
     },
@@ -590,8 +590,8 @@
         "lastup": 1676621764
     },
     "nonebot-plugin-picmenu": {
-        "down7": 9,
-        "down30": 12,
+        "down7": 4,
+        "down30": 11,
         "lastup": 1660628881
     },
     "nonebot-plugin-horserace": {
@@ -611,7 +611,7 @@
     },
     "nonebot-plugin-osubot": {
         "down7": 0,
-        "down30": 8,
+        "down30": 6,
         "lastup": 1794471360
     },
     "nonebot-plugin-acc-calculate": {
@@ -651,12 +651,12 @@
     },
     "nonebot-plugin-mcqq": {
         "down7": 1,
-        "down30": 15,
+        "down30": 14,
         "lastup": 1779543454
     },
     "nonebot-plugin-covid-19-by-guild": {
         "down7": 0,
-        "down30": 4,
+        "down30": 3,
         "lastup": 1659963760
     },
     "nonebot-plugin-wiki": {
@@ -686,7 +686,7 @@
     },
     "nonebot-plugin-moegoe": {
         "down7": 0,
-        "down30": 2,
+        "down30": 1,
         "lastup": 1704268658
     },
     "nonebot-plugin-pixivbot": {
@@ -700,28 +700,28 @@
         "lastup": 1694169880
     },
     "nonebot-plugin-treehelp": {
-        "down7": 68,
-        "down30": 210,
+        "down7": 27,
+        "down30": 193,
         "lastup": 1720845702
     },
     "nonebot-plugin-cqsat": {
         "down7": 0,
-        "down30": 4,
+        "down30": 2,
         "lastup": 1715343983
     },
     "nonebot-plugin-course": {
-        "down7": 8,
-        "down30": 11,
+        "down7": 3,
+        "down30": 10,
         "lastup": 1677402234
     },
     "nonebot-plugin-dialectlist": {
         "down7": 0,
-        "down30": 2,
+        "down30": 1,
         "lastup": 1793938143
     },
     "nonebot-plugin-offline-mahjong-helper": {
-        "down7": 5,
-        "down30": 16,
+        "down7": 9,
+        "down30": 21,
         "lastup": 1671954288
     },
     "nonebot-plugin-send": {
@@ -735,7 +735,7 @@
         "lastup": 1682782683
     },
     "nonebot-plugin-wordsnorote": {
-        "down7": 2,
+        "down7": 0,
         "down30": 8,
         "lastup": 1661849408
     },
@@ -765,18 +765,18 @@
         "lastup": 1759599680
     },
     "nonebot-plugin-mcqq-server": {
-        "down7": 25,
-        "down30": 34,
+        "down7": 26,
+        "down30": 39,
         "lastup": 1758007409
     },
     "nonebot-plugin-realesrgan": {
         "down7": 0,
-        "down30": 5,
+        "down30": 3,
         "lastup": 1697528111
     },
     "nonebot-plugin-wolf-kill": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1670995763
     },
     "nonebot-plugin-iot": {
@@ -805,8 +805,8 @@
         "lastup": 1664441219
     },
     "nonebot-plugin-picstatus": {
-        "down7": 11,
-        "down30": 28,
+        "down7": 10,
+        "down30": 30,
         "lastup": 1789814473
     },
     "nonebot-plugin-tuling": {
@@ -835,13 +835,13 @@
         "lastup": 1735665523
     },
     "nonebot-plugin-russian-ban": {
-        "down7": 1,
+        "down7": 0,
         "down30": 1,
         "lastup": 1750847379
     },
     "nonebot-plugin-ygo-trade": {
         "down7": 0,
-        "down30": 2,
+        "down30": 1,
         "lastup": 1665457150
     },
     "nonebot-plugin-novelai": {
@@ -851,12 +851,12 @@
     },
     "ayaka-games": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1682388454
     },
     "nonebot-plugin-ayaka-timezone": {
-        "down7": 6,
-        "down30": 10,
+        "down7": 2,
+        "down30": 8,
         "lastup": 1675046483
     },
     "nonebot-plugin-ayaka-prevent-bad-words": {
@@ -871,7 +871,7 @@
     },
     "nonebot-plugin-kfcrazy": {
         "down7": 0,
-        "down30": 9,
+        "down30": 8,
         "lastup": 1668410285
     },
     "nonebot-plugin-random": {
@@ -880,12 +880,12 @@
         "lastup": 1788160138
     },
     "nonebot-plugin-blacklist": {
-        "down7": 10,
+        "down7": 8,
         "down30": 76,
         "lastup": 1724484914
     },
     "nonebot-plugin-antiinsult": {
-        "down7": 2,
+        "down7": 0,
         "down30": 2,
         "lastup": 1725118836
     },
@@ -895,7 +895,7 @@
         "lastup": 1733233335
     },
     "nonebot-plugin-mahjong-scoreboard": {
-        "down7": 2,
+        "down7": 0,
         "down30": 2,
         "lastup": 1729355675
     },
@@ -916,12 +916,12 @@
     },
     "nonebot-plugin-person": {
         "down7": 0,
-        "down30": 4,
+        "down30": 2,
         "lastup": 1671070714
     },
     "nonebot-plugin-apex-api-query": {
         "down7": 0,
-        "down30": 24,
+        "down30": 23,
         "lastup": 1795254232
     },
     "nonebot-plugin-reborn": {
@@ -941,12 +941,12 @@
     },
     "nonebot-plugin-sky": {
         "down7": 1,
-        "down30": 5,
+        "down30": 3,
         "lastup": 1767073301
     },
     "nonebot-plugin-zyk-novelai": {
         "down7": 0,
-        "down30": 2,
+        "down30": 0,
         "lastup": 1682793002
     },
     "nonebot-plugin-repeep": {
@@ -966,7 +966,7 @@
     },
     "nonebot-plugin-bilibili-image": {
         "down7": 0,
-        "down30": 2,
+        "down30": 0,
         "lastup": 1672666166
     },
     "nonebot-plugin-trace-moe": {
@@ -981,7 +981,7 @@
     },
     "nonebot-plugin-chatgpt": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1681287029
     },
     "nonebot-plugin-majsoul": {
@@ -1005,8 +1005,8 @@
         "lastup": 1670737329
     },
     "nonebot-plugin-access-control": {
-        "down7": 20,
-        "down30": 72,
+        "down7": 19,
+        "down30": 73,
         "lastup": 1737621376
     },
     "nonebot-plugin-colormind": {
@@ -1070,8 +1070,8 @@
         "lastup": 1689038028
     },
     "nonebot-plugin-ping": {
-        "down7": 24,
-        "down30": 39,
+        "down7": 8,
+        "down30": 37,
         "lastup": 1702536435
     },
     "nonebot-plugin-face2cartoonpic": {
@@ -1085,8 +1085,8 @@
         "lastup": 1694416921
     },
     "nonebot-plugin-animalvoice": {
-        "down7": 32,
-        "down30": 43,
+        "down7": 20,
+        "down30": 41,
         "lastup": 1712455257
     },
     "nonebot-plugin-ayaka-scan-cmd": {
@@ -1096,12 +1096,12 @@
     },
     "nonebot-plugin-httpcat": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1672711082
     },
     "nonebot-plugin-revoke": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1745216931
     },
     "nonebot-plugin-setu-customization": {
@@ -1110,7 +1110,7 @@
         "lastup": 1741674513
     },
     "nonebot-plugin-l4d2-server": {
-        "down7": 4,
+        "down7": 3,
         "down30": 19,
         "lastup": 1796007067
     },
@@ -1135,8 +1135,8 @@
         "lastup": 1782464146
     },
     "nonebot-plugin-imgexploration": {
-        "down7": 62,
-        "down30": 78,
+        "down7": 42,
+        "down30": 82,
         "lastup": 1736606883
     },
     "nonebot-plugin-hypixel": {
@@ -1186,7 +1186,7 @@
     },
     "nonebot-plugin-orangedice": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1691055276
     },
     "nonebot-plugin-record": {
@@ -1205,7 +1205,7 @@
         "lastup": 1676452997
     },
     "nonebot-plugin-picmcstat": {
-        "down7": 4,
+        "down7": 3,
         "down30": 6,
         "lastup": 1764958066
     },
@@ -1215,7 +1215,7 @@
         "lastup": 1674363317
     },
     "nonebot-plugin-pvz": {
-        "down7": 3,
+        "down7": 0,
         "down30": 9,
         "lastup": 1677731136
     },
@@ -1226,17 +1226,17 @@
     },
     "qinglan-bot": {
         "down7": 0,
-        "down30": 16,
+        "down30": 14,
         "lastup": 1754388762
     },
     "nonebot-plugin-easy-group-manager": {
         "down7": 6,
-        "down30": 14,
+        "down30": 12,
         "lastup": 1690286428
     },
     "nonebot-plugin-group-link-guild": {
-        "down7": 0,
-        "down30": 4,
+        "down7": 19,
+        "down30": 23,
         "lastup": 1687751837
     },
     "nonebot-plugin-mcport": {
@@ -1245,8 +1245,8 @@
         "lastup": 1677284017
     },
     "nonebot-plugin-xdu-support": {
-        "down7": 9,
-        "down30": 15,
+        "down7": 13,
+        "down30": 17,
         "lastup": 1691902988
     },
     "nonebot-plugin-zyk-lightnvl": {
@@ -1275,8 +1275,8 @@
         "lastup": 1710945998
     },
     "nonebot-plugin-mcping": {
-        "down7": 5,
-        "down30": 34,
+        "down7": 1,
+        "down30": 32,
         "lastup": 1727862665
     },
     "nonebot-plugin-b23": {
@@ -1286,7 +1286,7 @@
     },
     "nonebot-plugin-autoreply": {
         "down7": 1,
-        "down30": 2,
+        "down30": 1,
         "lastup": 1732252441
     },
     "nonebot-plugin-setu-collection": {
@@ -1306,7 +1306,7 @@
     },
     "nonebot-plugin-dicky-pk": {
         "down7": 0,
-        "down30": 6,
+        "down30": 4,
         "lastup": 1731760296
     },
     "nonebot-plugin-eventmonitor": {
@@ -1315,8 +1315,8 @@
         "lastup": 1753454806
     },
     "nonebot-plugin-whateat-pic": {
-        "down7": 10,
-        "down30": 59,
+        "down7": 6,
+        "down30": 53,
         "lastup": 1792580208
     },
     "nonebot-plugin-matcher-block": {
@@ -1331,12 +1331,12 @@
     },
     "nonebot-plugin-maimai": {
         "down7": 4,
-        "down30": 10,
+        "down30": 11,
         "lastup": 1749522167
     },
     "nonebot-plugin-all4one": {
-        "down7": 65,
-        "down30": 67,
+        "down7": 59,
+        "down30": 69,
         "lastup": 1723387259
     },
     "nonebot-plugin-gsabyss": {
@@ -1356,7 +1356,7 @@
     },
     "nonebot-plugin-resolver": {
         "down7": 0,
-        "down30": 3,
+        "down30": 2,
         "lastup": 1751367403
     },
     "nonebot-plugin-bing-chat": {
@@ -1365,8 +1365,8 @@
         "lastup": 1681986497
     },
     "nonebot-plugin-send-anything-anywhere": {
-        "down7": 444,
-        "down30": 1891,
+        "down7": 332,
+        "down30": 1736,
         "lastup": 1723903854
     },
     "nonebot-plugin-random-stereotypes": {
@@ -1391,7 +1391,7 @@
     },
     "nonebot-plugin-warframe-mode": {
         "down7": 2,
-        "down30": 16,
+        "down30": 14,
         "lastup": 1680834850
     },
     "nonebot-plugin-bf1-groptools": {
@@ -1421,7 +1421,7 @@
     },
     "nonebot-plugin-autorepeater": {
         "down7": 0,
-        "down30": 2,
+        "down30": 1,
         "lastup": 1677862327
     },
     "nonebot-plugin-ai-timetable": {
@@ -1446,7 +1446,7 @@
     },
     "nonebot-plugin-chatgpt-on-qq": {
         "down7": 0,
-        "down30": 8,
+        "down30": 4,
         "lastup": 1708172030
     },
     "nonebot-plugin-tuan-chatgpt": {
@@ -1506,12 +1506,12 @@
     },
     "nonebot-plugin-quote": {
         "down7": 0,
-        "down30": 4,
+        "down30": 3,
         "lastup": 1786721268
     },
     "nonebot-plugin-memes-api": {
-        "down7": 5,
-        "down30": 19,
+        "down7": 4,
+        "down30": 17,
         "lastup": 1744714958
     },
     "nonebot-plugin-rrc": {
@@ -1570,8 +1570,8 @@
         "lastup": 1700219794
     },
     "nonebot-plugin-sayoroll": {
-        "down7": 4,
-        "down30": 24,
+        "down7": 0,
+        "down30": 20,
         "lastup": 1721182008
     },
     "nonebot-plugin-gw2": {
@@ -1581,7 +1581,7 @@
     },
     "nonebot-plugin-today-waifu": {
         "down7": 1,
-        "down30": 9,
+        "down30": 6,
         "lastup": 1748033327
     },
     "nonebot-plugin-sleep": {
@@ -1605,13 +1605,13 @@
         "lastup": 1796304311
     },
     "nonebot-plugin-bilichat": {
-        "down7": 3,
+        "down7": 1,
         "down30": 21,
         "lastup": 1767356282
     },
     "nonebot-plugin-genshinuid": {
-        "down7": 23,
-        "down30": 126,
+        "down7": 20,
+        "down30": 117,
         "lastup": 1789393435
     },
     "nonebot-plugin-blive-danmaku": {
@@ -1621,7 +1621,7 @@
     },
     "nonebot-plugin-clock": {
         "down7": 0,
-        "down30": 10,
+        "down30": 8,
         "lastup": 1772252775
     },
     "nonebot-plugin-sdgpt": {
@@ -1635,8 +1635,8 @@
         "lastup": 1711637257
     },
     "nonebot-plugin-pokemonfusion": {
-        "down7": 9,
-        "down30": 14,
+        "down7": 4,
+        "down30": 15,
         "lastup": 1698124420
     },
     "tatarubot2": {
@@ -1656,7 +1656,7 @@
     },
     "nonebot-plugin-akinator": {
         "down7": 2,
-        "down30": 3,
+        "down30": 2,
         "lastup": 1747038037
     },
     "nonebot-plugin-rename": {
@@ -1730,7 +1730,7 @@
         "lastup": 1697121437
     },
     "nonebot-plugin-logpile": {
-        "down7": 10,
+        "down7": 5,
         "down30": 50,
         "lastup": 1738826416
     },
@@ -1746,7 +1746,7 @@
     },
     "nonebot-plugin-hoshino-sign": {
         "down7": 0,
-        "down30": 5,
+        "down30": 1,
         "lastup": 1718465894
     },
     "nonebot-plugin-multincm": {
@@ -1770,8 +1770,8 @@
         "lastup": 1684223621
     },
     "nonebot-plugin-session": {
-        "down7": 526,
-        "down30": 2537,
+        "down7": 432,
+        "down30": 2328,
         "lastup": 1722669770
     },
     "nonebot-plugin-pluginupdatecheck": {
@@ -1870,13 +1870,13 @@
         "lastup": 1687699197
     },
     "nonebot-plugin-userinfo": {
-        "down7": 118,
-        "down30": 504,
+        "down7": 99,
+        "down30": 489,
         "lastup": 1724750497
     },
     "nonebot-plugin-poke": {
         "down7": 0,
-        "down30": 3,
+        "down30": 2,
         "lastup": 1774534674
     },
     "nonebot-plugin-friends": {
@@ -1891,7 +1891,7 @@
     },
     "nonebot-plugin-cp-broadcast": {
         "down7": 0,
-        "down30": 3,
+        "down30": 2,
         "lastup": 1794411742
     },
     "nonebot-plugin-cfassistant": {
@@ -1940,13 +1940,13 @@
         "lastup": 1689330729
     },
     "nonebot-plugin-templates": {
-        "down7": 5,
-        "down30": 11,
+        "down7": 0,
+        "down30": 10,
         "lastup": 1692870996
     },
     "nonebot-plugin-pokesomeone": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1689698613
     },
     "nonebot-plugin-dall-e": {
@@ -1985,7 +1985,7 @@
         "lastup": 1690691313
     },
     "nonebot-plugin-bind": {
-        "down7": 12,
+        "down7": 0,
         "down30": 17,
         "lastup": 1697120509
     },
@@ -2011,7 +2011,7 @@
     },
     "nonebot-plugin-muteme": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1692583320
     },
     "nonebot-plugin-jx3": {
@@ -2025,13 +2025,13 @@
         "lastup": 1733922113
     },
     "dicergirl": {
-        "down7": 2,
-        "down30": 24,
+        "down7": 1,
+        "down30": 22,
         "lastup": 1700624540
     },
     "nonebot-plugin-uvdiviner": {
-        "down7": 2,
-        "down30": 8,
+        "down7": 1,
+        "down30": 7,
         "lastup": 1697092154
     },
     "nonebot-plugin-push": {
@@ -2050,7 +2050,7 @@
         "lastup": 1697185940
     },
     "nonebot-plugin-anime-trace": {
-        "down7": 1,
+        "down7": 0,
         "down30": 2,
         "lastup": 1743067857
     },
@@ -2076,7 +2076,7 @@
     },
     "nonebot-plugin-fakemsg": {
         "down7": 2,
-        "down30": 11,
+        "down30": 7,
         "lastup": 1793499062
     },
     "nonebot-plugin-alchelper": {
@@ -2190,8 +2190,8 @@
         "lastup": 1776329059
     },
     "nonebot-plugin-maimaidx": {
-        "down7": 13,
-        "down30": 42,
+        "down7": 17,
+        "down30": 46,
         "lastup": 1793621221
     },
     "nonebot-plugin-getbapics": {
@@ -2230,22 +2230,22 @@
         "lastup": 1708485563
     },
     "nonebot-plugin-user": {
-        "down7": 323,
-        "down30": 1886,
+        "down7": 243,
+        "down30": 1697,
         "lastup": 1784867980
     },
     "nonebot-plugin-shorturl": {
-        "down7": 47,
-        "down30": 58,
+        "down7": 10,
+        "down30": 57,
         "lastup": 1709208599
     },
     "nonebot-plugin-filehost": {
-        "down7": 76,
-        "down30": 241,
+        "down7": 29,
+        "down30": 217,
         "lastup": 1709261883
     },
     "nonebot-plugin-smms": {
-        "down7": 3,
+        "down7": 0,
         "down30": 5,
         "lastup": 1700753058
     },
@@ -2275,13 +2275,13 @@
         "lastup": 1716902662
     },
     "nonebot-plugin-waiter": {
-        "down7": 6163,
-        "down30": 16538,
+        "down7": 2493,
+        "down30": 16222,
         "lastup": 1737549492
     },
     "nonebot-plugin-imagemaster": {
         "down7": 0,
-        "down30": 4,
+        "down30": 2,
         "lastup": 1718094615
     },
     "nonebot-plugin-nikke": {
@@ -2300,7 +2300,7 @@
         "lastup": 1704789296
     },
     "nonebot-plugin-mypower": {
-        "down7": 12,
+        "down7": 0,
         "down30": 12,
         "lastup": 1796665633
     },
@@ -2321,7 +2321,7 @@
     },
     "nonebot-plugin-gemini": {
         "down7": 0,
-        "down30": 2,
+        "down30": 1,
         "lastup": 1734750538
     },
     "haruka-bot-red": {
@@ -2381,7 +2381,7 @@
     },
     "nonebot-plugin-kawaii-status": {
         "down7": 2,
-        "down30": 26,
+        "down30": 25,
         "lastup": 1739084473
     },
     "nonebot-plugin-vits-tts": {
@@ -2391,7 +2391,7 @@
     },
     "nonebot-plugin-chatglm-plus": {
         "down7": 1,
-        "down30": 5,
+        "down30": 3,
         "lastup": 1723946659
     },
     "nonebot-plugin-fishing": {
@@ -2416,13 +2416,13 @@
     },
     "nonebot-plugin-orangejuice": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1753623355
     },
     "nonebot-plugin-md": {
-        "down7": 0,
-        "down30": 0,
-        "lastup": 1751440447
+        "down7": 18,
+        "down30": 18,
+        "lastup": 1797224597
     },
     "nonebot-plugin-duel": {
         "down7": 0,
@@ -2455,7 +2455,7 @@
         "lastup": 1713054800
     },
     "nonebot-plugin-auto-bot-selector": {
-        "down7": 29,
+        "down7": 24,
         "down30": 36,
         "lastup": 1712598058
     },
@@ -2510,8 +2510,8 @@
         "lastup": 1748175280
     },
     "nonebot-plugin-sticker-saver": {
-        "down7": 8,
-        "down30": 35,
+        "down7": 7,
+        "down30": 32,
         "lastup": 1737214235
     },
     "nonebot-plugin-anime-downloader": {
@@ -2545,7 +2545,7 @@
         "lastup": 1715784552
     },
     "nonebot-plugin-kurogames": {
-        "down7": 2,
+        "down7": 0,
         "down30": 5,
         "lastup": 1758723421
     },
@@ -2565,8 +2565,8 @@
         "lastup": 1743945500
     },
     "nonebot-plugin-calc24": {
-        "down7": 0,
-        "down30": 0,
+        "down7": 2,
+        "down30": 2,
         "lastup": 1722530084
     },
     "nonebot-plugin-nai3-bot": {
@@ -2575,7 +2575,7 @@
         "lastup": 0
     },
     "nonebot-plugin-dg-lab-play": {
-        "down7": 1,
+        "down7": 0,
         "down30": 1,
         "lastup": 1716320351
     },
@@ -2591,7 +2591,7 @@
     },
     "nonebot-plugin-plus-one": {
         "down7": 2,
-        "down30": 6,
+        "down30": 5,
         "lastup": 1716911029
     },
     "nonebot-plugin-aising": {
@@ -2640,8 +2640,8 @@
         "lastup": 1728807835
     },
     "nonebot-plugin-multigpt": {
-        "down7": 4,
-        "down30": 10,
+        "down7": 0,
+        "down30": 9,
         "lastup": 1718520007
     },
     "nonebot-plugin-mcsm": {
@@ -2750,7 +2750,7 @@
         "lastup": 1755080814
     },
     "nonebot-plugin-system-command": {
-        "down7": 2,
+        "down7": 0,
         "down30": 4,
         "lastup": 1732891115
     },
@@ -2761,7 +2761,7 @@
     },
     "nonebot-plugin-gpt-sovits": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1726374466
     },
     "nonebot-plugin-wakatime": {
@@ -2806,12 +2806,12 @@
     },
     "nonebot-plugin-fakepic": {
         "down7": 1,
-        "down30": 3,
+        "down30": 2,
         "lastup": 1734653262
     },
     "pokepoke-miss": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1723741700
     },
     "nonebot-plugin-ehentai-search": {
@@ -2830,17 +2830,17 @@
         "lastup": 1772451068
     },
     "nonebot-plugin-looklike": {
-        "down7": 2,
+        "down7": 0,
         "down30": 3,
         "lastup": 1724767388
     },
     "nonebot-plugin-wait-a-minute": {
-        "down7": 1,
-        "down30": 137,
+        "down7": 14,
+        "down30": 150,
         "lastup": 1795005534
     },
     "nonebot-plugin-repesix": {
-        "down7": 2,
+        "down7": 0,
         "down30": 5,
         "lastup": 1746362878
     },
@@ -2851,7 +2851,7 @@
     },
     "nonebot-plugin-mute": {
         "down7": 0,
-        "down30": 2,
+        "down30": 0,
         "lastup": 1723968464
     },
     "nekro-agent": {
@@ -2870,8 +2870,8 @@
         "lastup": 1794979246
     },
     "nonebot-plugin-lxns-maimai": {
-        "down7": 0,
-        "down30": 6,
+        "down7": 1,
+        "down30": 7,
         "lastup": 1749873010
     },
     "nonebot-plugin-sendpic": {
@@ -2896,12 +2896,12 @@
     },
     "nonebot-plugin-werewolf": {
         "down7": 3,
-        "down30": 5,
+        "down30": 4,
         "lastup": 1749025878
     },
     "nonebot-plugin-tarina-lang-turbo": {
-        "down7": 160,
-        "down30": 1188,
+        "down7": 96,
+        "down30": 1031,
         "lastup": 1730126810
     },
     "nonebot-plugin-acgalaxy": {
@@ -2911,7 +2911,7 @@
     },
     "nonebot-plugin-qrrender": {
         "down7": 0,
-        "down30": 4,
+        "down30": 3,
         "lastup": 1726233974
     },
     "nonebot-plugin-weather-rank": {
@@ -2930,13 +2930,13 @@
         "lastup": 1726571418
     },
     "nonebot-plugin-uninfo": {
-        "down7": 1633,
-        "down30": 6298,
+        "down7": 1347,
+        "down30": 6136,
         "lastup": 1788153097
     },
     "nonebot-plugin-inspect": {
-        "down7": 24,
-        "down30": 94,
+        "down7": 18,
+        "down30": 78,
         "lastup": 1728119586
     },
     "nonebot-plugin-batch-withdrawal": {
@@ -2961,7 +2961,7 @@
     },
     "nonebot-plugin-pjsk-helper": {
         "down7": 0,
-        "down30": 30,
+        "down30": 29,
         "lastup": 1728701254
     },
     "nonebot-plugin-color-see-see": {
@@ -3060,8 +3060,8 @@
         "lastup": 1730056119
     },
     "nonebot-plugin-nailongremove": {
-        "down7": 2,
-        "down30": 3,
+        "down7": 3,
+        "down30": 4,
         "lastup": 1751217564
     },
     "nonebot-plugin-pmhelp": {
@@ -3196,7 +3196,7 @@
     },
     "nonebot-plugin-auto-sendlike": {
         "down7": 0,
-        "down30": 4,
+        "down30": 3,
         "lastup": 1748610634
     },
     "nonebot-plugin-kindness-lesson": {
@@ -3236,7 +3236,7 @@
     },
     "nonebot-plugin-resolver2": {
         "down7": 0,
-        "down30": 7,
+        "down30": 5,
         "lastup": 1760410457
     },
     "nonebot-plugin-water-geoup-stats": {
@@ -3300,7 +3300,7 @@
         "lastup": 1741924306
     },
     "nonebot-plugin-addons-manager": {
-        "down7": 1,
+        "down7": 0,
         "down30": 1,
         "lastup": 1734838589
     },
@@ -3315,13 +3315,13 @@
         "lastup": 1759947941
     },
     "nonebot-plugin-prometheus": {
-        "down7": 287,
-        "down30": 1329,
+        "down7": 216,
+        "down30": 1220,
         "lastup": 1757506713
     },
     "nonebot-plugin-pjsekaihelper": {
         "down7": 0,
-        "down30": 30,
+        "down30": 28,
         "lastup": 1735206217
     },
     "nonebot-plugin-quark": {
@@ -3361,7 +3361,7 @@
     },
     "nonebot-plugin-apod": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1790415044
     },
     "nonebot-plugin-envious": {
@@ -3420,7 +3420,7 @@
         "lastup": 1737796565
     },
     "nonebot-plugin-deepseek": {
-        "down7": 9,
+        "down7": 11,
         "down30": 36,
         "lastup": 1784868380
     },
@@ -3436,7 +3436,7 @@
     },
     "nonebot-plugin-groups-aichat": {
         "down7": 0,
-        "down30": 4,
+        "down30": 3,
         "lastup": 1751102784
     },
     "nonebot-plugin-suggarchat": {
@@ -3451,7 +3451,7 @@
     },
     "nonebot-plugin-llmchat": {
         "down7": 1,
-        "down30": 14,
+        "down30": 12,
         "lastup": 1787646955
     },
     "nonebot-plugin-luoguluck": {
@@ -3466,7 +3466,7 @@
     },
     "nonebot-plugin-aitalk": {
         "down7": 0,
-        "down30": 3,
+        "down30": 2,
         "lastup": 1767206778
     },
     "nonebot-plugin-timed-nickname-updater": {
@@ -3475,7 +3475,7 @@
         "lastup": 1740568128
     },
     "nonebot-plugin-meme-stickers": {
-        "down7": 1,
+        "down7": 0,
         "down30": 3,
         "lastup": 1747037511
     },
@@ -3491,12 +3491,12 @@
     },
     "nonebot-plugin-binsearch": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1778414375
     },
     "nonebot-plugin-chatgpt-api": {
         "down7": 0,
-        "down30": 2,
+        "down30": 1,
         "lastup": 1741067080
     },
     "nonebot-plugin-random-reply": {
@@ -3511,7 +3511,7 @@
     },
     "nonebot-plugin-guess-song": {
         "down7": 0,
-        "down30": 32,
+        "down30": 31,
         "lastup": 1792332551
     },
     "nonebot-plugin-paminet-nodirtymsg": {
@@ -3550,13 +3550,13 @@
         "lastup": 1792468575
     },
     "nonebot-plugin-jm": {
-        "down7": 1,
+        "down7": 0,
         "down30": 3,
         "lastup": 1758119449
     },
     "nonebot-plugin-zssm": {
         "down7": 10,
-        "down30": 19,
+        "down30": 18,
         "lastup": 1748962075
     },
     "nonebot-plugin-gemini-vision": {
@@ -3565,8 +3565,8 @@
         "lastup": 1759475991
     },
     "nonebot-plugin-oi-helper": {
-        "down7": 9,
-        "down30": 34,
+        "down7": 6,
+        "down30": 29,
         "lastup": 1768888531
     },
     "nonebot-plugin-mclib": {
@@ -3586,7 +3586,7 @@
     },
     "nonebot-plugin-error-report": {
         "down7": 0,
-        "down30": 4,
+        "down30": 2,
         "lastup": 1743339380
     },
     "nonebot-plugin-asmr100": {
@@ -3595,13 +3595,13 @@
         "lastup": 1748325073
     },
     "nonebot-plugin-skland": {
-        "down7": 27,
-        "down30": 94,
+        "down7": 25,
+        "down30": 77,
         "lastup": 1794906787
     },
     "nonebot-plugin-argot": {
-        "down7": 78,
-        "down30": 274,
+        "down7": 70,
+        "down30": 259,
         "lastup": 1759244588
     },
     "nonebot-plugin-github-release-notifier": {
@@ -3675,8 +3675,8 @@
         "lastup": 1791891267
     },
     "nonebot-plugin-ciku": {
-        "down7": 0,
-        "down30": 0,
+        "down7": 3,
+        "down30": 3,
         "lastup": 1749642566
     },
     "nonebot-plugin-noadpls": {
@@ -3705,7 +3705,7 @@
         "lastup": 1759123138
     },
     "nonebot-plugin-multi-source-daily": {
-        "down7": 1,
+        "down7": 0,
         "down30": 1,
         "lastup": 1749079060
     },
@@ -3725,8 +3725,8 @@
         "lastup": 1746935718
     },
     "nonebot-plugin-picmenu-next": {
-        "down7": 2,
-        "down30": 10,
+        "down7": 3,
+        "down30": 11,
         "lastup": 1786016266
     },
     "nonebot-plugin-nyaturingtest": {
@@ -3735,12 +3735,12 @@
         "lastup": 1747499745
     },
     "nonebot-plugin-clovers": {
-        "down7": 18,
-        "down30": 35,
+        "down7": 2,
+        "down30": 34,
         "lastup": 1796557702
     },
     "nonebot-plugin-pokemonle": {
-        "down7": 5,
+        "down7": 4,
         "down30": 6,
         "lastup": 1791883804
     },
@@ -3780,7 +3780,7 @@
         "lastup": 1753267707
     },
     "nonebot-plugin-sunset-reminder": {
-        "down7": 2,
+        "down7": 1,
         "down30": 2,
         "lastup": 1750060702
     },
@@ -3790,8 +3790,8 @@
         "lastup": 1750680860
     },
     "nonebot-plugin-orm": {
-        "down7": 4947,
-        "down30": 11759,
+        "down7": 1487,
+        "down30": 11553,
         "lastup": 1792647575
     },
     "nonebot-plugin-exdi": {
@@ -3801,7 +3801,7 @@
     },
     "nonebot-plugin-xibao": {
         "down7": 0,
-        "down30": 3,
+        "down30": 2,
         "lastup": 1775386512
     },
     "nonebot-plugin-vv": {
@@ -3831,7 +3831,7 @@
     },
     "nonebot-plugin-fishing2": {
         "down7": 0,
-        "down30": 6,
+        "down30": 4,
         "lastup": 1773764415
     },
     "nonebot-plugin-llm-helper": {
@@ -3861,7 +3861,7 @@
     },
     "nonebot-plugin-nmcweather": {
         "down7": 0,
-        "down30": 4,
+        "down30": 2,
         "lastup": 1753865232
     },
     "nonebot-plugin-fuckfinalshell": {
@@ -3870,8 +3870,8 @@
         "lastup": 1753887631
     },
     "nonebot-plugin-value": {
-        "down7": 1,
-        "down30": 24,
+        "down7": 3,
+        "down30": 7,
         "lastup": 1775274552
     },
     "nonebot-plugin-mcplayer-render": {
@@ -3880,8 +3880,8 @@
         "lastup": 1754798065
     },
     "nonebot-plugin-alisten": {
-        "down7": 16,
-        "down30": 77,
+        "down7": 12,
+        "down30": 61,
         "lastup": 1761471828
     },
     "nonebot-plugin-simple-setu": {
@@ -3905,8 +3905,8 @@
         "lastup": 1755091716
     },
     "nonebot-plugin-abs": {
-        "down7": 17,
-        "down30": 79,
+        "down7": 13,
+        "down30": 63,
         "lastup": 1763960942
     },
     "nonebot-plugin-imagelibrary": {
@@ -3951,7 +3951,7 @@
     },
     "nonebot-plugin-who-is-spy": {
         "down7": 1,
-        "down30": 3,
+        "down30": 2,
         "lastup": 1758028615
     },
     "nonebot-plugin-dst-qq": {
@@ -3975,8 +3975,8 @@
         "lastup": 1758865177
     },
     "nonebot-plugin-htmlkit": {
-        "down7": 3849,
-        "down30": 7090,
+        "down7": 617,
+        "down30": 7093,
         "lastup": 1768654457
     },
     "nonebot-plugin-mhcodes": {
@@ -3985,8 +3985,8 @@
         "lastup": 1759043855
     },
     "nonebot-plugin-parser": {
-        "down7": 34,
-        "down30": 215,
+        "down7": 30,
+        "down30": 190,
         "lastup": 1794483443
     },
     "nonebot-plugin-kookcardmessage": {
@@ -4045,13 +4045,13 @@
         "lastup": 1775134221
     },
     "nonebot-plugin-manosaba-memes": {
-        "down7": 6,
+        "down7": 5,
         "down30": 21,
         "lastup": 1787018131
     },
     "nonebot-plugin-course-schedule": {
-        "down7": 1,
-        "down30": 5,
+        "down7": 2,
+        "down30": 6,
         "lastup": 1779771682
     },
     "nonebot-plugin-ipinfo": {
@@ -4096,7 +4096,7 @@
     },
     "nonebot-plugin-rollpig": {
         "down7": 0,
-        "down30": 3,
+        "down30": 2,
         "lastup": 1772515350
     },
     "nonebot-plugin-instagram": {
@@ -4105,8 +4105,8 @@
         "lastup": 1765776163
     },
     "nonebot-plugin-mcserver-status-check": {
-        "down7": 1,
-        "down30": 26,
+        "down7": 2,
+        "down30": 24,
         "lastup": 1768497176
     },
     "nonebot-plugin-perithacus": {
@@ -4116,7 +4116,7 @@
     },
     "nonebot-plugin-quickreply": {
         "down7": 0,
-        "down30": 2,
+        "down30": 1,
         "lastup": 1768536036
     },
     "nonebot-plugin-jimeng": {
@@ -4131,7 +4131,7 @@
     },
     "nonebot-plugin-ai-groupmate": {
         "down7": 0,
-        "down30": 39,
+        "down30": 14,
         "lastup": 1794541415
     },
     "nonebot-plugin-trans-progress": {
@@ -4160,12 +4160,12 @@
         "lastup": 1768395851
     },
     "nonebot-plugin-bf6-stats": {
-        "down7": 0,
-        "down30": 0,
+        "down7": 1,
+        "down30": 1,
         "lastup": 1768398219
     },
     "nonebot-plugin-bili2mp4": {
-        "down7": 1,
+        "down7": 0,
         "down30": 4,
         "lastup": 1776270036
     },
@@ -4180,8 +4180,8 @@
         "lastup": 1774285845
     },
     "nonebot-plugin-uniconf": {
-        "down7": 81,
-        "down30": 553,
+        "down7": 70,
+        "down30": 550,
         "lastup": 1769744888
     },
     "nonebot-plugin-dice-helper": {
@@ -4190,18 +4190,18 @@
         "lastup": 1773113298
     },
     "nonebot-plugin-mcpclient": {
-        "down7": 1,
-        "down30": 8,
+        "down7": 3,
+        "down30": 10,
         "lastup": 1769767481
     },
     "nonebot-plugin-bittorrents": {
-        "down7": 3,
-        "down30": 23,
+        "down7": 15,
+        "down30": 35,
         "lastup": 1789699765
     },
     "nonebot-plugin-shiro-personification": {
         "down7": 5,
-        "down30": 11,
+        "down30": 9,
         "lastup": 1786213879
     },
     "nonebot-plugin-shiro-web-console": {
@@ -4231,7 +4231,7 @@
     },
     "nonebot-plugin-rikka": {
         "down7": 0,
-        "down30": 54,
+        "down30": 43,
         "lastup": 1796196496
     },
     "nonebot-plugin-cardimg": {
@@ -4241,7 +4241,7 @@
     },
     "nonebot-plugin-mute-cat": {
         "down7": 0,
-        "down30": 2,
+        "down30": 1,
         "lastup": 1774097970
     },
     "nonebot-plugin-trumpwatcher": {
@@ -4251,7 +4251,7 @@
     },
     "nonebot-plugin-mc-whitelist-controller": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1785665692
     },
     "nonebot-plugin-nbnhhsh": {
@@ -4286,12 +4286,12 @@
     },
     "nonebot-plugin-endfield": {
         "down7": 1,
-        "down30": 3,
+        "down30": 2,
         "lastup": 1778162832
     },
     "nonebot-plugin-maimaimonitor": {
-        "down7": 0,
-        "down30": 4,
+        "down7": 1,
+        "down30": 5,
         "lastup": 1791885824
     },
     "nonebot-plugin-cs2radar": {
@@ -4350,8 +4350,8 @@
         "lastup": 1776333326
     },
     "nonebot-plugin-amrita": {
-        "down7": 81,
-        "down30": 572,
+        "down7": 71,
+        "down30": 570,
         "lastup": 1795264857
     },
     "nonebot-plugin-osumania-toolkit": {
@@ -4360,18 +4360,18 @@
         "lastup": 1787754028
     },
     "nonebot-plugin-kuwo": {
-        "down7": 6,
-        "down30": 51,
+        "down7": 2,
+        "down30": 49,
         "lastup": 1796147055
     },
     "nonebot-plugin-hermes": {
         "down7": 0,
-        "down30": 3,
+        "down30": 2,
         "lastup": 1792570381
     },
     "nonebot-plugin-umamusume": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1777863469
     },
     "nonebot-plugin-namepy": {
@@ -4381,7 +4381,7 @@
     },
     "nonebot-plugin-dotcharacter": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1779012056
     },
     "nonebot-plugin-bililive": {
@@ -4415,13 +4415,13 @@
         "lastup": 1779013183
     },
     "nonebot-plugin-maimai-raking": {
-        "down7": 0,
-        "down30": 6,
+        "down7": 1,
+        "down30": 7,
         "lastup": 1793149215
     },
     "nonebot-plugin-permission": {
-        "down7": 212,
-        "down30": 1433,
+        "down7": 147,
+        "down30": 1261,
         "lastup": 1783781891
     },
     "nonebot-plugin-group-heat": {
@@ -4546,12 +4546,12 @@
     },
     "nonebot-plugin-ruok": {
         "down7": 0,
-        "down30": 2,
+        "down30": 0,
         "lastup": 1794213098
     },
     "nonebot-plugin-rollpig-plus": {
         "down7": 3,
-        "down30": 16,
+        "down30": 13,
         "lastup": 1793272650
     },
     "nonebot-plugin-palworld-sync": {
@@ -4600,7 +4600,7 @@
         "lastup": 1783482281
     },
     "nonebot-plugin-cnrail": {
-        "down7": 2,
+        "down7": 0,
         "down30": 3,
         "lastup": 1789816408
     },
@@ -4620,7 +4620,7 @@
         "lastup": 1786299177
     },
     "nonebot-plugin-aawarframe": {
-        "down7": 102,
+        "down7": 88,
         "down30": 311,
         "lastup": 1797037267
     },
@@ -4640,9 +4640,9 @@
         "lastup": 1786826762
     },
     "nonebot-plugin-ncqrcode": {
-        "down7": 0,
-        "down30": 3,
-        "lastup": 1786867447
+        "down7": 9,
+        "down30": 12,
+        "lastup": 1797239451
     },
     "nonebot-plugin-livetennis": {
         "down7": 0,
@@ -4661,7 +4661,7 @@
     },
     "nonebot-plugin-chikari-yinpa-fix": {
         "down7": 0,
-        "down30": 14,
+        "down30": 3,
         "lastup": 1794620548
     },
     "nonebot-plugin-komari-status": {
@@ -4670,13 +4670,13 @@
         "lastup": 1787901257
     },
     "nonebot-plugin-onebot-luckperms": {
-        "down7": 92,
-        "down30": 92,
+        "down7": 85,
+        "down30": 95,
         "lastup": 1797159530
     },
     "nonebot-plugin-aigf-master": {
         "down7": 1,
-        "down30": 41,
+        "down30": 7,
         "lastup": 1793867960
     },
     "nonebot-plugin-advisor": {
@@ -4695,13 +4695,13 @@
         "lastup": 1793611514
     },
     "nonebot-plugin-yijing": {
-        "down7": 3,
+        "down7": 2,
         "down30": 9,
         "lastup": 1786550442
     },
     "nonebot-plugin-varolant": {
-        "down7": 1,
-        "down30": 7,
+        "down7": 2,
+        "down30": 8,
         "lastup": 1789494771
     },
     "nonebot-plugin-wuwa-emoji": {
@@ -4726,7 +4726,7 @@
     },
     "nonebot-plugin-agent-chat": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1792117434
     },
     "nonebot-plugin-github-release": {
@@ -4736,7 +4736,7 @@
     },
     "nonebot-plugin-botui": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1792242810
     },
     "nonebot-plugin-lsay": {
@@ -4760,13 +4760,13 @@
         "lastup": 1795102518
     },
     "nonebot-plugin-volt-toy": {
-        "down7": 11,
-        "down30": 28,
-        "lastup": 1797058210
+        "down7": 20,
+        "down30": 36,
+        "lastup": 1797253980
     },
     "nonebot-plugin-myom": {
         "down7": 0,
-        "down30": 1,
+        "down30": 0,
         "lastup": 1793957452
     },
     "nonebot-plugin-number-meme": {
@@ -4815,7 +4815,7 @@
         "lastup": 1796040970
     },
     "nonebot-plugin-spg": {
-        "down7": 28,
+        "down7": 3,
         "down30": 33,
         "lastup": 1796590455
     }
